@@ -9,3 +9,5 @@ Thumbs.db
 .streamlit/secrets.toml
 .pytest_cache/
 .mypy_cache/
+
+models_backup/
